@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **This repository is archived. Development has moved.**
+>
+> ForkMyFolio is now maintained as a single monorepo:
+> **[github.com/NemesisGuy/forkmyfolio-oss](https://github.com/NemesisGuy/forkmyfolio-oss)**
+> (backend, admin frontend, public Nuxt frontend and reverse proxy in one repo).
+>
+> Please open issues, pull requests and questions there. This repository is
+> kept read-only for historical reference and will not receive further updates.
+
+---
 # ForkMyFolio Backend API
 
 ForkMyFolio is a digital portfolio platform. This repository contains the source code for its modern Spring Boot REST API backend.
